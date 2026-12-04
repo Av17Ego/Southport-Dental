@@ -7,7 +7,7 @@
 <meta name="description" content="Southport Dental is a family dental office in Southport, Elmira NY. Dr. Trung D. Tran, DMD offers same-day CEREC crowns, dental implant crowns, dentures and Valplast flexible partials. Call (607) 732-2555.">
 <meta name="keywords" content="dentist Southport NY, dentist Elmira NY, same day crowns Elmira, CEREC crowns, dental implants Elmira, dentures Elmira NY, Valplast partials, Dr. Trung Tran">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0D1B4C">
+<meta name="theme-color" content="#ffffff">
 <!-- When the site goes live, add: <link rel="canonical" href="https://YOURDOMAIN.com/"> and og:url -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Southport Dental · Your Southport &amp; Elmira, NY Dentist">
@@ -33,7 +33,7 @@
    PICTURE: the real team in front of that window, framed large in the hero, with live "open now" and same-day-crown cards.
    COLOUR and TYPE: logo navy #0D1B4C + logo teal #0B7A8F, coral accent from the window; Fraunces (echoes the logo serif) + Plus Jakarta Sans.
    LAYOUT: full-width bands from header to footer, a sticky call/book bar on phones, appointment form as the closing act. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1433);--soft:light-dark(#FAFCFD,#0f1d45);--card:light-dark(#ffffff,#13234f);--ink:light-dark(#0D1B4C,#EEF3FF);--muted:light-dark(#4A5778,#AEB9D6);--line:light-dark(#DCE6EE,#24356a);--teal:#0B7A8F;--teal2:light-dark(#0B7A8F,#46BECD);--navy:#0D1B4C;--coral:#FF7A66;--sun:#FFC24B;--ok:#16A34A;--r:0;--sh:0 18px 40px -26px rgba(13,27,76,.28)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1433);--soft:light-dark(#FAFCFD,#0f1d45);--card:light-dark(#ffffff,#13234f);--ink:light-dark(#1F2A44,#EEF3FF);--muted:light-dark(#4A5778,#AEB9D6);--line:light-dark(#DCE6EE,#24356a);--teal:#0B7A8F;--teal2:light-dark(#0B7A8F,#46BECD);--navy:#0D1B4C;--coral:#FF7A66;--sun:#FFC24B;--ok:#16A34A;--r:0;--sh:0 18px 40px -26px rgba(13,27,76,.28)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -62,11 +62,12 @@ h2{font-size:clamp(30px,4vw,46px)}h3{font-size:21px}p{margin:0}a{color:inherit}i
 
 <!-- ============ TOP BAR + HEADER ============ -->
 <style>
-.top{background:var(--navy);color:#DDE6FF;font-size:14px}.top .wrap{display:flex;gap:22px;align-items:center;min-height:42px;flex-wrap:wrap}
-.top a{text-decoration:none;display:inline-flex;gap:7px;align-items:center}.top svg{width:15px;height:15px;color:#7FD3DE}.top .sp{flex:1}
+.top{position:relative;z-index:51;background:color-mix(in srgb,var(--bg) 55%,transparent);color:var(--ink);font-size:14px;border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent)}.top .wrap{display:flex;gap:22px;align-items:center;min-height:42px;flex-wrap:wrap}
+.top a{text-decoration:none;display:inline-flex;gap:7px;align-items:center}.top svg{width:15px;height:15px;color:var(--teal2)}.top .sp{flex:1}
 .stat{display:inline-flex;align-items:center;gap:8px;font-weight:600}.dot{width:9px;height:9px;border-radius:50%;background:#94a3b8}.dot.on{background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.25)}
-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
-header.scrolled{border-color:var(--line);box-shadow:0 10px 30px -24px rgba(13,27,76,.5)}
+header{position:sticky;top:0;z-index:50;background:transparent;border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.scrolled{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line);box-shadow:0 10px 30px -24px rgba(13,27,76,.5)}
+header{transition:background .3s,border-color .3s,box-shadow .3s}
 .nav{display:flex;align-items:center;gap:24px;min-height:84px}.logo{display:block;width:170px;flex:none}.logo img{width:100%;height:auto}
 .logo .dk{display:none}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo .lt{display:none}:root:not([data-theme=light]) .logo .dk{display:block}}
 :root[data-theme=dark] .logo .lt{display:none}:root[data-theme=dark] .logo .dk{display:block}
@@ -97,34 +98,31 @@ header.scrolled{border-color:var(--line);box-shadow:0 10px 30px -24px rgba(13,27
 <main id="top">
 <!-- ============ HERO ============ -->
 <style>
-.hero{position:relative;overflow:hidden;padding:clamp(36px,5vw,72px) 0 clamp(64px,8vw,110px);background:
- radial-gradient(520px 420px at 92% 8%,light-dark(rgba(255,194,75,.12),rgba(255,194,75,.08)),transparent 70%),
- radial-gradient(620px 520px at 70% 95%,light-dark(rgba(255,122,102,.08),rgba(255,122,102,.06)),transparent 70%),
- radial-gradient(700px 600px at 0% 0%,light-dark(rgba(11,122,143,.07),rgba(70,190,205,.10)),transparent 70%),
- linear-gradient(180deg,var(--soft),var(--bg))}
-.hero{border-bottom:1px solid var(--line)}
-.hgrid{display:grid;grid-template-columns:1.02fr 1fr;gap:clamp(32px,5vw,72px);align-items:center;position:relative;z-index:1}
-.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:0;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:14.5px;color:var(--muted);box-shadow:0 10px 24px -18px rgba(13,27,76,.5)}
-.pill b{background:var(--teal);color:#fff;border-radius:0;padding:2px 10px;font-size:13px;white-space:nowrap}@media(max-width:520px){.pill{font-size:13px}}
-h1{font-size:clamp(40px,5.6vw,70px);line-height:1.02;margin:22px 0 0;letter-spacing:-.02em}
+.hero{position:relative;overflow:hidden;margin-top:calc(-1 * var(--hh,127px));padding:calc(var(--hh,127px) + clamp(40px,6vw,80px)) 0 clamp(56px,7vw,96px);min-height:min(900px,100vh);display:flex;align-items:center;border-bottom:1px solid var(--line)}
+.hbg{position:absolute;inset:0;z-index:0}.hbg img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hbg:after{content:"";position:absolute;inset:0;background:
+ linear-gradient(90deg,color-mix(in srgb,var(--bg) 94%,transparent) 0%,color-mix(in srgb,var(--bg) 86%,transparent) 42%,color-mix(in srgb,var(--bg) 45%,transparent) 72%,color-mix(in srgb,var(--bg) 30%,transparent) 100%),
+ linear-gradient(180deg,color-mix(in srgb,var(--bg) 50%,transparent) 0%,transparent 30%,transparent 75%,color-mix(in srgb,var(--bg) 60%,transparent) 100%)}
+.hero .wrap{width:100%}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center;position:relative;z-index:1}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;background:color-mix(in srgb,var(--card) 85%,transparent);border:1px solid var(--line);font-weight:600;font-size:14.5px;color:var(--muted)}
+.pill b{background:var(--teal);color:#fff;padding:2px 10px;font-size:13px;white-space:nowrap}@media(max-width:520px){.pill{font-size:13px}}
+h1{font-size:clamp(40px,5.4vw,68px);line-height:1.03;margin:22px 0 0;letter-spacing:-.02em}
 h1 .u{background:linear-gradient(transparent 64%,light-dark(rgba(255,194,75,.55),rgba(255,194,75,.35)) 64%,light-dark(rgba(255,194,75,.55),rgba(255,194,75,.35)) 92%,transparent 92%)}
-.hero .lede{font-size:clamp(17px,1.6vw,19.5px)}.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.hero .lede{font-size:clamp(17px,1.6vw,19.5px);color:light-dark(#3C4864,#C9D2EA)}.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
 .trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:38px;max-width:600px}
-.trust div{background:var(--card);border:1px solid var(--line);border-radius:0;padding:14px 16px}
+.trust div{background:color-mix(in srgb,var(--card) 82%,transparent);border:1px solid var(--line);padding:14px 16px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .trust b{display:block;font-family:Fraunces,serif;font-size:24px;color:var(--teal2);line-height:1.1}.trust span{font-size:13.5px;color:var(--muted);font-weight:500;line-height:1.35;display:block;margin-top:3px}
-.art{position:relative;padding:22px 0 36px 26px}
-.frame{position:relative;border-radius:0;overflow:hidden;aspect-ratio:5/4;box-shadow:var(--sh);border:8px solid var(--card)}
-.frame img{width:100%;height:100%;object-fit:cover;object-position:52% 50%}
-.blob{position:absolute;inset:-2% -4% 8% 10%;background:linear-gradient(135deg,#FFC24B,#FF7A66 35%,#9C8CF2 60%,#5CC4E0 85%,#7ED8A0);opacity:.18}
-.float{position:absolute;background:var(--card);border-radius:0;padding:14px 18px;box-shadow:var(--sh);display:flex;gap:12px;align-items:center;border:1px solid var(--line);font-size:13.5px;color:var(--muted);line-height:1.35}
-.float b{display:block;color:var(--ink);font-size:15.5px}.float .ic{width:44px;height:44px;border-radius:0;display:grid;place-items:center;flex:none}
-.float .ic svg{width:22px;height:22px}.f1{left:0;bottom:6px}.f1 .ic{background:light-dark(#E6F6F8,#173a5c);color:var(--teal2)}
-.f2{right:-14px;top:0}.f2 .ic{background:light-dark(#FFF1EE,#3a2440);color:var(--coral)}
-.chalk{position:absolute;right:-6px;bottom:-14px;width:130px;transform:rotate(5deg);border-radius:0;border:5px solid var(--card);box-shadow:var(--sh)}
-@media(max-width:900px){.hgrid{grid-template-columns:1fr}.art{order:-1;padding:10px 6px 28px 6px;max-width:560px;margin:0 auto;width:100%}.f2{right:0}.chalk{width:96px;right:6px}}
-@media(max-width:520px){.trust{grid-template-columns:1fr 1fr 1fr;gap:8px}.trust div{padding:11px}.trust b{font-size:19px}.trust span{font-size:12.5px}.float{padding:10px 12px}.float .ic{width:36px;height:36px}.chalk{display:none}.ctas .btn{flex:1 1 100%}}
+.qcard{background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-top:4px solid var(--teal);box-shadow:var(--sh);padding:clamp(22px,2.6vw,32px)}
+.qcard h2{font-size:clamp(24px,2.4vw,30px)}.qcard .sub{color:var(--muted);font-size:15px;margin:6px 0 18px}
+.qstat{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--muted);padding:10px 12px;background:var(--soft);border:1px solid var(--line);margin-bottom:18px}
+#fSub:not(:empty):before{content:"· "}.qcard .btn{width:100%;margin-top:4px}.qcard .fld.bad select{border-color:#DC2626}.qcard .fine{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+@media(max-width:960px){.hgrid{grid-template-columns:1fr}.hero{min-height:0}.hbg img{object-position:70% 30%}
+ .hbg:after{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 70%,transparent) 0%,color-mix(in srgb,var(--bg) 88%,transparent) 40%,color-mix(in srgb,var(--bg) 96%,transparent) 100%)}}
+@media(max-width:520px){.trust{gap:8px}.trust div{padding:11px}.trust b{font-size:19px}.trust span{font-size:12.5px}.ctas .btn{flex:1 1 100%}}
 </style>
 <section class="hero">
+ <div class="hbg" aria-hidden="true"><img src="img/team2.webp" width="1166" height="656" fetchpriority="high" alt=""></div>
  <div class="wrap hgrid">
   <div>
    <span class="pill"><b>Since 2003</b>Family dentistry in Southport, NY</span>
@@ -133,12 +131,16 @@ h1 .u{background:linear-gradient(transparent 64%,light-dark(rgba(255,194,75,.55)
    <div class="ctas"><a class="btn btn-p" href="#book"><svg><use href="#i-cal"/></svg>Request an Appointment</a><a class="btn btn-o" href="tel:+16077322555"><svg><use href="#i-phone"/></svg>Call (607) 732-2555</a></div>
    <div class="trust"><div><b>20+ yrs</b><span>caring for Southport smiles</span></div><div><b>1 visit</b><span>same-day CEREC crowns</span></div><div><b>6</b><span>modern treatment rooms</span></div></div>
   </div>
-  <div class="art">
-   <div class="blob" aria-hidden="true"></div>
-   <div class="frame"><img src="img/team2.webp" width="1166" height="656" fetchpriority="high" alt="The Southport Dental team with Dr. Trung D. Tran in front of a colorful stained-glass window"></div>
-   <div class="float f1"><span class="ic"><svg><use href="#i-clock"/></svg></span><div><b id="fStatus">Open Mon–Fri</b><span id="fSub">Call to book your visit</span></div></div>
-   <div class="float f2"><span class="ic"><svg><use href="#i-tooth"/></svg></span><div><b>Crowns in one visit</b>No temporaries with CEREC</div></div>
-   <img class="chalk" src="img/sign.webp" width="584" height="778" loading="lazy" alt="Chalkboard in the Southport Dental office: We love to see your smile">
+  <div class="qcard">
+   <form id="quick" novalidate>
+    <h2>Request an appointment</h2><p class="sub">We'll call you to confirm a time.</p>
+    <div class="qstat"><span class="dot" id="qdot"></span><span id="fStatus">Open Mon–Fri</span><span style="font-weight:500" id="fSub"></span></div>
+    <div class="fld"><label for="qname">Full name <i>*</i></label><input id="qname" autocomplete="name"></div>
+    <div class="fld"><label for="qphone">Phone <i>*</i></label><input id="qphone" type="tel" inputmode="tel" autocomplete="tel"></div>
+    <div class="fld"><label for="qreason">Reason for visit <i>*</i></label><select id="qreason"><option value="">Choose one</option><option>Checkup &amp; cleaning</option><option>Same-day CEREC crown</option><option>Dental implant crown</option><option>Dentures</option><option>Valplast flexible partial</option><option>Tooth pain / problem</option><option>Other</option></select></div>
+    <button class="btn btn-p" type="submit"><svg><use href="#i-cal"/></svg>Request My Appointment</button>
+    <p class="fine">New and returning patients welcome to request a visit.</p>
+   </form>
   </div>
  </div>
 </section>
@@ -151,7 +153,7 @@ h1 .u{background:linear-gradient(transparent 64%,light-dark(rgba(255,194,75,.55)
 .tab{display:flex;gap:14px;align-items:center;text-align:left;width:100%;padding:16px 18px;border-radius:0;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 16.5px/1.3 inherit;cursor:pointer;transition:.25s;min-height:64px}
 .tab .ti{width:42px;height:42px;border-radius:0;background:var(--soft);display:grid;place-items:center;color:var(--teal2);flex:none;transition:.25s}.tab .ti svg{width:22px;height:22px}
 .tab small{display:block;font-weight:500;color:var(--muted);font-size:13.5px;margin-top:2px}
-.tab[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:var(--sh)}.tab[aria-selected=true] small{color:#B9C6EA}.tab[aria-selected=true] .ti{background:var(--teal);color:#fff}
+.tab[aria-selected=true]{background:var(--teal);color:#fff;border-color:var(--teal);box-shadow:var(--sh)}.tab[aria-selected=true] small{color:#D5F1F5}.tab[aria-selected=true] .ti{background:rgba(255,255,255,.2);color:#fff}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:var(--sh);min-height:430px}
 .panel[hidden]{display:none}.panel .pi{position:relative;background:var(--soft)}.panel .pi img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 .panel .pt{padding:clamp(24px,3vw,40px)}.panel h3{font-size:clamp(24px,2.4vw,30px)}.panel p{color:var(--muted);margin-top:14px}
@@ -175,15 +177,15 @@ h1 .u{background:linear-gradient(transparent 64%,light-dark(rgba(255,194,75,.55)
 
 <!-- ============ CEREC FEATURE ============ -->
 <style>
-.cerec{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-.cerec:before{content:"";position:absolute;width:640px;height:640px;right:-200px;top:-220px;border-radius:50%;background:radial-gradient(circle,rgba(70,190,205,.35),transparent 65%)}
+.cerec{background:light-dark(#EEF8FA,#0f1d45);position:relative;overflow:hidden;border-block:1px solid var(--line)}
+.cerec:before{content:"";position:absolute;width:640px;height:640px;right:-200px;top:-220px;border-radius:50%;background:radial-gradient(circle,light-dark(rgba(70,190,205,.22),rgba(70,190,205,.18)),transparent 65%)}
 .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,70px);align-items:center;position:relative}
-.cerec .kick{color:#7FD3DE}.cerec .lede{color:#C3CEEC}
-.cimg{border-radius:0;overflow:hidden;border:6px solid rgba(255,255,255,.08);box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}.cimg img{width:100%;aspect-ratio:3/2;object-fit:cover}
+
+.cimg{border-radius:0;overflow:hidden;border:6px solid var(--card);box-shadow:var(--sh)}.cimg img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .steps{display:grid;gap:14px;margin:30px 0 32px}
-.step{display:flex;gap:16px;align-items:flex-start;padding:16px 18px;border-radius:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
-.step .n{width:40px;height:40px;border-radius:0;background:var(--teal);display:grid;place-items:center;font-weight:700;flex:none}
-.step b{display:block;font-size:17px}.step span{color:#C3CEEC;font-size:15px}
+.step{display:flex;gap:16px;align-items:flex-start;padding:16px 18px;border-radius:0;background:var(--card);border:1px solid var(--line)}
+.step .n{width:40px;height:40px;border-radius:0;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.step b{display:block;font-size:17px}.step span{color:var(--muted);font-size:15px}
 @media(max-width:900px){.cgrid{grid-template-columns:1fr}}
 </style>
 <section class="band cerec" id="cerec" aria-labelledby="cerec-h">
@@ -212,7 +214,7 @@ h1 .u{background:linear-gradient(transparent 64%,light-dark(rgba(255,194,75,.55)
 .feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
 .feat{background:var(--soft);border-radius:0;padding:18px}.feat b{display:block;font-size:16.5px}.feat span{color:var(--muted);font-size:14.5px;line-height:1.5;display:block;margin-top:4px}
 .drcard{margin-top:24px;display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:0;padding:16px 18px}
-.drcard .av{width:54px;height:54px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:Fraunces,serif;font-size:20px;flex:none}
+.drcard .av{width:54px;height:54px;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:Fraunces,serif;font-size:20px;flex:none}
 .drcard b{display:block}.drcard span{color:var(--muted);font-size:14.5px}
 @media(max-width:900px){.agrid{grid-template-columns:1fr}.apics{max-width:460px}}
 @media(max-width:520px){.feats{grid-template-columns:1fr}}
@@ -335,9 +337,9 @@ h1 .u{background:linear-gradient(transparent 64%,light-dark(rgba(255,194,75,.55)
 .ibox b{display:block}.ibox span{color:var(--muted);font-size:15px}
 .hours{width:100%;border-collapse:collapse;margin-top:6px;font-size:15px}.hours td{padding:5px 0;border-bottom:1px dashed var(--line)}.hours td:last-child{text-align:right;white-space:nowrap}
 .hours tr.today td{color:var(--teal2);font-weight:700}
-.store{display:flex;gap:16px;align-items:center;background:var(--navy);color:#fff;border-radius:0;padding:14px;text-decoration:none}
-.store img{width:96px;height:110px;object-fit:cover;border-radius:0;flex:none}.store b{display:block;font-size:17px}.store span{color:#C3CEEC;font-size:14.5px}
-.store em{font-style:normal;color:#7FD3DE;font-weight:700;display:inline-flex;gap:6px;align-items:center;margin-top:6px}.store em svg{width:16px;height:16px}
+.store{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:0;padding:14px;text-decoration:none}
+.store img{width:96px;height:110px;object-fit:cover;border-radius:0;flex:none}.store b{display:block;font-size:17px}.store span{color:var(--muted);font-size:14.5px}
+.store em{font-style:normal;color:var(--teal2);font-weight:700;display:inline-flex;gap:6px;align-items:center;margin-top:6px}.store em svg{width:16px;height:16px}
 @media(max-width:900px){.bgrid{grid-template-columns:1fr}}@media(max-width:520px){.row{grid-template-columns:1fr;gap:0}}
 </style>
 <section class="band book" id="book" aria-labelledby="book-h">
@@ -394,10 +396,10 @@ h1 .u{background:linear-gradient(transparent 64%,light-dark(rgba(255,194,75,.55)
 
 <!-- ============ FOOTER + MOBILE BAR ============ -->
 <style>
-footer{background:var(--navy);color:#C3CEEC;padding:64px 0 28px}
-.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}.ft img{width:190px}.ft h4{color:#fff;font-size:15px;margin:0 0 14px}
-.ft a{text-decoration:none;display:block;padding:4px 0}.ft a:hover{color:#fff}.ft p{font-size:15px}
-.legal{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+footer{background:light-dark(#F3F9FA,#0f1d45);color:var(--muted);padding:64px 0 28px;border-top:1px solid var(--line)}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}.ft img{width:190px}.ft h4{color:var(--ink);font-size:15px;margin:0 0 14px}
+.ft a{text-decoration:none;display:block;padding:4px 0}.ft a:hover{color:var(--teal2)}.ft p{font-size:15px}
+.legal{border-top:1px solid var(--line);margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
 .mbar{display:none}
 @media(max-width:800px){.ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:span 2}
  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
@@ -406,7 +408,7 @@ footer{background:var(--navy);color:#C3CEEC;padding:64px 0 28px}
 <footer>
  <div class="wrap">
   <div class="ft">
-   <div><img src="img/logo-white.webp" width="427" height="161" loading="lazy" alt="Southport Dental"><p style="margin-top:16px;max-width:320px">Family and restorative dentistry in Southport, Elmira NY. Serving Chemung County since 2003. We keep you smiling.</p></div>
+   <div><a class="logo" href="#top" style="width:190px"><img class="lt" src="img/logo.webp" width="427" height="161" loading="lazy" alt="Southport Dental"><img class="dk" src="img/logo-white.webp" width="427" height="161" loading="lazy" alt=""></a><p style="margin-top:16px;max-width:320px">Family and restorative dentistry in Southport, Elmira NY. Serving Chemung County since 2003. We keep you smiling.</p></div>
    <div><h4>Visit</h4><p>1141 Broadway Street, Suite 5<br>Elmira, NY 14904</p><a href="https://www.google.com/maps/search/?api=1&query=Southport+Dental+1141+Broadway+St+Suite+5+Elmira+NY+14904">Get directions →</a></div>
    <div><h4>Contact</h4><a href="tel:+16077322555">(607) 732-2555</a><p>Fax (607) 732-4447</p><a href="mailto:southportdental1141@yahoo.com" style="word-break:break-all">southportdental1141@yahoo.com</a></div>
    <div><h4>Explore</h4><a href="#services">Services</a><a href="#cerec">Same-day crowns</a><a href="#team">Our team</a><a href="#faq">FAQ</a><a href="#book">Request appointment</a></div>
@@ -485,9 +487,21 @@ const DN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"
 function status(){const{d,m}=nyNow();const h=HRS[d];let open=false,txt,sub;
  if(h&&m>=h[0]&&m<h[1]){open=true;txt="Open now";sub="Until "+fmt(h[1])+" today"}
  else{let nd=d,first=true;for(let k=0;k<8;k++){const hh=HRS[nd];if(hh&&(!first||m<hh[0])){txt="Closed now";sub="Opens "+(nd==d?"today":nd==(d+1)%7?"tomorrow":DN[nd])+" at "+fmt(hh[0]);break}nd=(nd+1)%7;first=false}}
- $("#dot").classList.toggle("on",open);$("#status").textContent=txt+" · "+sub;$("#fStatus").textContent=txt;$("#fSub").textContent=sub;
+ $("#dot").classList.toggle("on",open);$("#qdot").classList.toggle("on",open);$("#status").textContent=txt+" · "+sub;$("#fStatus").textContent=txt;$("#fSub").textContent=sub;
  document.querySelectorAll("#hours tr").forEach(r=>r.classList.toggle("today",+r.dataset.d==d))}
 status();setInterval(status,60000);
+
+/* ---- Let the hero photo run behind the top bar + header ---- */
+const setHH=()=>document.documentElement.style.setProperty("--hh",(document.querySelector(".top").offsetHeight+document.getElementById("hdr").offsetHeight)+"px");
+setHH();addEventListener("resize",setHH);
+
+/* ---- Hero quick form: hands off to the main appointment form ---- */
+const fmtPhone=v=>{const d=v.replace(/\D/g,"").slice(0,10);return d.length>6?`(${d.slice(0,3)}) ${d.slice(3,6)}-${d.slice(6)}`:d.length>3?`(${d.slice(0,3)}) ${d.slice(3)}`:d};
+$("#qphone").addEventListener("input",e=>{e.target.value=fmtPhone(e.target.value)});
+$("#quick").addEventListener("submit",e=>{e.preventDefault();
+ const bad=[["qname",v=>v.trim().length>1],["qphone",v=>v.replace(/\D/g,"").length>=10],["qreason",v=>!!v]].filter(([id,ok])=>{const el=$("#"+id),b=!ok(el.value);el.closest(".fld").classList.toggle("bad",b);el.setAttribute("aria-invalid",b);return b});
+ if(bad.length){$("#"+bad[0][0]).focus();return}
+ $("#name").value=$("#qname").value;$("#phone").value=$("#qphone").value;$("#reason").value=$("#qreason").value;$("#appt").requestSubmit()});
 
 /* ---- Header, menu, mobile bar ---- */
 const hdr=$("#hdr"),mbar=$("#mbar"),nav=$("#nav"),bur=$("#burger");
