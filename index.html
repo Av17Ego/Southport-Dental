@@ -375,6 +375,23 @@ h1 .u{background:linear-gradient(transparent 64%,light-dark(rgba(255,194,75,.55)
   </div>
  </div>
 </section>
+<!-- ============ MAP ============ -->
+<style>
+.map{position:relative;border-top:1px solid var(--line);background:var(--soft)}
+.map iframe{display:block;width:100%;height:clamp(360px,42vw,480px);border:0}
+.mapcard{position:absolute;left:max(5vw,18px);top:50%;transform:translateY(-50%);background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);padding:26px 28px;max-width:340px}
+.mapcard h2{font-size:26px}.mapcard p{color:var(--muted);margin:10px 0 18px;font-size:15.5px}.mapcard .btn{width:100%}
+@media(min-width:1350px){.mapcard{left:calc((100vw - 1240px)/2 + 18px)}}
+@media(max-width:700px){.mapcard{position:static;transform:none;max-width:none;border-left:0;border-right:0;box-shadow:none}}
+</style>
+<section class="map" id="map" aria-labelledby="map-h">
+ <iframe title="Map of Southport Dental, 1141 Broadway Street, Suite 5, Elmira NY 14904" src="https://www.google.com/maps?q=Southport+Dental,+1141+Broadway+St+Suite+5,+Elmira,+NY+14904&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+ <div class="mapcard">
+  <h2 id="map-h">Find us in Southport</h2>
+  <p>1141 Broadway Street, Suite 5<br>Elmira, NY 14904<br>Look for the red Southport Dental sign.</p>
+  <a class="btn btn-p" href="https://www.google.com/maps/dir/?api=1&amp;destination=Southport+Dental+1141+Broadway+St+Suite+5+Elmira+NY+14904"><svg><use href="#i-pin"/></svg>Get Directions</a>
+ </div>
+</section>
 </main>
 
 <!-- ============ FOOTER + MOBILE BAR ============ -->
